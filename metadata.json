@@ -1,0 +1,6 @@
+{
+  "name": "OpsDesk IT Help Desk & Ticket Management",
+  "description": "Centralized IT Help Desk and Ticket Management System with 200+ tickets, 9 REST APIs, 4 KPI dashboards, priority-based SLA escalation, and RBAC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
